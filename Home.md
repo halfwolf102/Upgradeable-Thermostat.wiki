@@ -9,8 +9,8 @@ Placeholder
 ### Automatic Mode
 ### Energy Efficiency Module
 ## Thermostat Durability
-### Crytacoo Casing
 ### Status Textures
+### Crytacoo Casing
 ## Deluxe thermostat variant
 ## Cheats and Debug
 ## Inverted operations mod (feature request)
