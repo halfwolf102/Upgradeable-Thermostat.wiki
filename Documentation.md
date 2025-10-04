@@ -1,3 +1,7 @@
+# List of references used or added in the mod
+
+***
+
 |Tuning Name | Tuning ID | Instance Hex | Type | Usage | Notes |
 | :----------- | :----------- | :----------- | :----------- | :----------- | :----------- |
 | Halfwolf102:loot_cheat_Thermostat_Auto_Unlock | 7555858213341631456 | 68DBCD032B7213E0 | Action/Loot | Used to set Temperature Sensor upgrade state to complete | |
