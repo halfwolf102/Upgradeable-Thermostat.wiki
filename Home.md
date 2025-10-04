@@ -1,3 +1,5 @@
-# Welcome to the Upgradeable-Thermostat wiki!<Br>
-<Br>
-Please see the "List of references..." to the right of this page for mod documentation.
+# Welcome to the Upgradeable-Thermostat wiki!<br>
+Please see the documentation section for a list of references, tuning IDs, etc. used or added by this mod.<br>
+***
+# WIP<br>
+Placeholder Text
